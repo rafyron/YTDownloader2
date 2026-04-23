@@ -456,7 +456,7 @@
             Icon = (Icon)resources.GetObject("$this.Icon");
             Name = "Form1";
             StartPosition = FormStartPosition.CenterScreen;
-            Text = "MSW Multimedia Downloader - Versão 2.0.2";
+            Text = "MD Multimedia Downloader - Versão 2.0.2";
             Load += Form1_Load;
             tableLayoutPanel1.ResumeLayout(false);
             tableLayoutPanel1.PerformLayout();

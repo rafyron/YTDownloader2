@@ -344,7 +344,7 @@ namespace YTDownloader
             {
                 var assembly = typeof(YoutubeClient).Assembly;
                 var currentVersion = assembly.GetName().Version;
-                label4.Text = $"MSW Multimedia Downloader / Versão do Sistema: 2.0.2 / Versão atual da API: {currentVersion}";
+                label4.Text = $"MD Multimedia Downloader / Versão do Sistema: 2.0.2G / Versão atual da API: {currentVersion}";
 
                 using (var httpClient = new HttpClient())
                 {
@@ -360,10 +360,10 @@ namespace YTDownloader
 
                         // 1. Defina a URL para onde o usuário deve ir para baixar a nova versão.
                         //    Troque este link por um link real do seu repositório no GitHub, Google Drive, etc.
-                        string downloadUrl = "https://github.com/SEU_USUARIO/SEU_PROJETO/releases/latest";
+                        string downloadUrl = "https://github.com/rafyron/YTDownloader2/releases/download/v.2.0.2G/MDYTDownloader2.0.2G.rar";
 
                         // 2. Prepara a mensagem da caixa de diálogo
-                        string message = $"Ótima notícia! Uma nova atualização para o programa está disponível, o que deve corrigir problemas recentes de download.\n\n" +
+                        string message = $"Nova versão! Uma nova atualização para o programa está disponível, o que deve corrigir problemas recentes de download.\n\n" +
                                          $"Deseja ir para a página de download para baixar a versão mais recente?\n\n" +
                                          $"Sua versão da API: {currentVersion}\n" +
                                          $"Nova versão disponível: {latestVersion}";
